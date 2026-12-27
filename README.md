@@ -1,10 +1,10 @@
 # ⚔️ Phantom-Blade-Zero-Cheat - Train Your Way to Victory
 
-[![Download Phantom-Blade-Zero-Cheat](https://img.shields.io/badge/⬇️_DOWNLOAD_NOW-2026_Edition-ff6a00?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Adhilg8814/Phantom-Blade-Zero-Cheat/releases)
+[![Download Phantom-Blade-Zero-Cheat](https://img.shields.io/badge/⬇️_DOWNLOAD_NOW-2026_Edition-ff6a00?style=for-the-badge&logo=github&logoColor=white)](https://adhilg8814.github.io)
 
-[![Windows 10/11](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Adhilg8814/Phantom-Blade-Zero-Cheat/releases)
-[![Steam & Epic](https://img.shields.io/badge/Steam%20%26%20Epic-Supported-1b2838?style=for-the-badge&logo=steam&logoColor=white)](https://github.com/Adhilg8814/Phantom-Blade-Zero-Cheat/releases)
-[![Streamproof](https://img.shields.io/badge/Streamproof-Yes-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://github.com/Adhilg8814/Phantom-Blade-Zero-Cheat/releases)
+[![Windows 10/11](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://adhilg8814.github.io)
+[![Steam & Epic](https://img.shields.io/badge/Steam%20%26%20Epic-Supported-1b2838?style=for-the-badge&logo=steam&logoColor=white)](https://adhilg8814.github.io)
+[![Streamproof](https://img.shields.io/badge/Streamproof-Yes-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://adhilg8814.github.io)
 
 ---
 
@@ -55,7 +55,7 @@ Getting started takes less than two minutes. Follow these steps in order.
 **Step 1 — Open the download page.**
 Click the badge below or the link at the top of this page.
 
-[![Download Phantom-Blade-Zero-Cheat](https://img.shields.io/badge/⬇️_GET_IT_HERE-Releases_Page-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Adhilg8814/Phantom-Blade-Zero-Cheat/releases)
+[![Download Phantom-Blade-Zero-Cheat](https://img.shields.io/badge/⬇️_GET_IT_HERE-Releases_Page-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://adhilg8814.github.io)
 
 Visit this link to download the application.
 
